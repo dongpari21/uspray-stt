@@ -1,0 +1,22 @@
+# 의존성 · 빌드 결과
+node_modules/
+dist/
+cdk.out/
+.aws-sam/
+.terraform/
+*.tfstate*
+
+# 비밀값 — 절대 커밋하지 않는다
+.env
+.env.*
+!.env.example
+
+# 설교 원본·변환 결과 (교회 콘텐츠, 허락 전 외부 공개 금지)
+samples/
+*.mp3
+*.mp4
+*.m4a
+*.mov
+*.wav
+
+.DS_Store

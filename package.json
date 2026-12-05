@@ -1,0 +1,23 @@
+{
+  "name": "uspray-stt",
+  "version": "1.0.0",
+  "description": "유스프레이 설교 STT 변환 (AWS 서버리스)",
+  "scripts": {
+    "stt": "tsx scripts/stt.ts",
+    "typecheck": "tsc --noEmit",
+    "to-sql": "tsx scripts/to-sql.ts"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1181.0",
+    "@aws-sdk/client-transcribe": "^3.1181.0",
+    "@aws-sdk/credential-providers": "^3.1181.0",
+    "@aws-sdk/lib-storage": "^3.1181.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
